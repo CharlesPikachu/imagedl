@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "timestamp_utc": "2026-11-26T09:20:05.779353+00:00",
+  "date": "2026-12-01",
+  "timestamp_utc": "2026-12-01T17:14:04.282346+00:00",
   "query": "Pikachu, JK, Cute Animals, Mountains, Girls, Red Panda, James Webb, Jellyfish, Apollo L1, Anatomy, Bridge, Northern Lights",
   "max_search": 10,
   "max_download_per_client": 10,
@@ -11,22 +11,23 @@
       "download_ok": true,
       "ok": true,
       "n_results": 33,
-      "n_downloaded": 8,
+      "n_downloaded": 9,
       "error": null,
       "downloaded_images": [
         "daily_test_results/BingImageClient/00000001.jpg",
-        "daily_test_results/BingImageClient/00000010.jpg",
-        "daily_test_results/BingImageClient/00000009.jpg",
+        "daily_test_results/BingImageClient/00000006.jpg",
         "daily_test_results/BingImageClient/00000003.jpg",
-        "daily_test_results/BingImageClient/00000007.jpg",
+        "daily_test_results/BingImageClient/00000004.png",
+        "daily_test_results/BingImageClient/00000002.jpg",
         "daily_test_results/BingImageClient/00000005.jpg",
         "daily_test_results/BingImageClient/00000008.png",
-        "daily_test_results/BingImageClient/00000002.png"
+        "daily_test_results/BingImageClient/00000010.png",
+        "daily_test_results/BingImageClient/00000009.webp"
       ],
       "search_samples": [
-        "https://images.hdqwalls.com/download/cute-pikachu-6o-3840x2160.jpg",
-        "https://pngimg.com/uploads/pokemon/pokemon_PNG14.png",
-        "https://wallpapers-clan.com/wp-content/uploads/2024/06/pokemon-pikachu-electric-jump-desktop-wallpaper-preview.jpg"
+        "https://mag.geek-planet.com/wp-content/uploads/2026/07/pikachu-artwork-officiel.jpg",
+        "https://i.pinimg.com/736x/82/e7/d5/82e7d52336cff4e9d9fa9dfc7d307790.jpg",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/screenshot-2026-08-28-at-12-21-05-pm.jpg?&fit=crop&w=1600&h=900"
       ]
     },
     {
@@ -66,19 +67,19 @@
       "downloaded_images": [
         "daily_test_results/DanbooruImageClient/00000004.jpg",
         "daily_test_results/DanbooruImageClient/00000001.jpg",
+        "daily_test_results/DanbooruImageClient/00000002.gif",
         "daily_test_results/DanbooruImageClient/00000010.jpg",
         "daily_test_results/DanbooruImageClient/00000009.jpg",
         "daily_test_results/DanbooruImageClient/00000006.jpg",
         "daily_test_results/DanbooruImageClient/00000007.jpg",
         "daily_test_results/DanbooruImageClient/00000005.jpg",
-        "daily_test_results/DanbooruImageClient/00000008.png",
-        "daily_test_results/DanbooruImageClient/00000003.png",
-        "daily_test_results/DanbooruImageClient/00000002.png"
+        "daily_test_results/DanbooruImageClient/00000008.jpg",
+        "daily_test_results/DanbooruImageClient/00000003.png"
       ],
       "search_samples": [
-        "https://cdn.donmai.us/original/c5/40/c540e388937d0e170453180d685887db.jpg",
-        "https://cdn.donmai.us/original/0f/4e/0f4eae0d9d06e55b15b4206a6df71832.png",
-        "https://cdn.donmai.us/original/81/2b/812be33e17eb5da9eda626bad40702e3.png"
+        "https://cdn.donmai.us/original/a9/ef/a9ef764ca6ddb5008ffe560c2c666a26.jpg",
+        "https://cdn.donmai.us/original/da/f7/daf7d23a2b4de7e03153b64ae9800b68.gif",
+        "https://cdn.donmai.us/original/67/45/6745e2c53397ced2baca81dfb8471226.png"
       ]
     },
     {
@@ -179,7 +180,7 @@
       "search_ok": true,
       "download_ok": true,
       "ok": true,
-      "n_results": 23,
+      "n_results": 36,
       "n_downloaded": 10,
       "error": null,
       "downloaded_images": [
@@ -195,9 +196,9 @@
         "daily_test_results/WeiboImageClient/00000008.jpg"
       ],
       "search_samples": [
-        "https://wx4.sinaimg.cn/mw2000/a76d6d9dly1h0t6fsm1huj20zk1bete9.jpg",
-        "https://wx3.sinaimg.cn/mw2000/a76d6d9dly1h0t6fsdqx8j20zk1bejwx.jpg",
-        "https://wx2.sinaimg.cn/mw2000/a76d6d9dly1h0t6ft409cj22c02c0b29.jpg"
+        "https://wx3.sinaimg.cn/large/0093OYiAgy1ii9notn2azj30k00zkt9v.jpg",
+        "https://wx2.sinaimg.cn/large/0093OYiAgy1ii9nqij1fxj30k00zkq47.jpg",
+        "https://wx3.sinaimg.cn/mw2000/005T5dZogy1i9u70iru0zj30tm07cgmk.jpg"
       ]
     },
     {
@@ -261,13 +262,13 @@
       "error": null,
       "downloaded_images": [
         "daily_test_results/SogouImageClient/00000001.jpg",
-        "daily_test_results/SogouImageClient/00000010.jpg",
         "daily_test_results/SogouImageClient/00000009.jpg",
         "daily_test_results/SogouImageClient/00000003.jpg",
         "daily_test_results/SogouImageClient/00000007.jpg",
         "daily_test_results/SogouImageClient/00000004.png",
         "daily_test_results/SogouImageClient/00000002.jpg",
         "daily_test_results/SogouImageClient/00000005.jpg",
+        "daily_test_results/SogouImageClient/00000010.png",
         "daily_test_results/SogouImageClient/00000008.jpg",
         "daily_test_results/SogouImageClient/00000006.png"
       ],
@@ -290,17 +291,17 @@
         "daily_test_results/YandexImageClient/00000001.jpg",
         "daily_test_results/YandexImageClient/00000010.jpg",
         "daily_test_results/YandexImageClient/00000009.jpg",
-        "daily_test_results/YandexImageClient/00000006.jpg",
         "daily_test_results/YandexImageClient/00000003.jpg",
+        "daily_test_results/YandexImageClient/00000005.png",
         "daily_test_results/YandexImageClient/00000007.jpg",
         "daily_test_results/YandexImageClient/00000002.jpg",
-        "daily_test_results/YandexImageClient/00000005.jpg",
-        "daily_test_results/YandexImageClient/00000008.jpg"
+        "daily_test_results/YandexImageClient/00000008.jpg",
+        "daily_test_results/YandexImageClient/00000006.png"
       ],
       "search_samples": [
-        "https://static.wikia.nocookie.net/monster/images/8/8c/025Pikachu_Pok%C3%A9mon_Pia.png/revision/latest/scale-to-width-down/1200?cb=20170814093111",
-        "https://i.pinimg.com/originals/b5/bf/64/b5bf644703c95a558657c69f57285fea.jpg?nii=t",
-        "https://static.wikia.nocookie.net/nintendo/images/8/8d/PKMNSV025-Cap.png/revision/latest?cb=20230531020104&path-prefix=en"
+        "https://i.pinimg.com/736x/14/07/8a/14078a56f0962547281e57526eee271d.jpg",
+        "https://static.wikia.nocookie.net/islandside-tales/images/7/77/Pikachu.png/revision/latest/scale-to-width-down/1200?cb=20181223204048",
+        "https://i.pinimg.com/originals/9b/19/7c/9b197c8319bc174a44a1429c32168de9.jpg"
       ]
     },
     {
@@ -365,19 +366,19 @@
       "downloaded_images": [
         "daily_test_results/SafebooruImageClient/00000004.jpg",
         "daily_test_results/SafebooruImageClient/00000001.jpg",
+        "daily_test_results/SafebooruImageClient/00000010.jpg",
         "daily_test_results/SafebooruImageClient/00000009.jpg",
         "daily_test_results/SafebooruImageClient/00000006.jpg",
+        "daily_test_results/SafebooruImageClient/00000007.jpg",
         "daily_test_results/SafebooruImageClient/00000005.jpg",
-        "daily_test_results/SafebooruImageClient/00000010.png",
         "daily_test_results/SafebooruImageClient/00000008.jpg",
-        "daily_test_results/SafebooruImageClient/00000003.png",
         "daily_test_results/SafebooruImageClient/00000002.png",
-        "daily_test_results/SafebooruImageClient/00000007.png"
+        "daily_test_results/SafebooruImageClient/00000003.gif"
       ],
       "search_samples": [
-        "https://safebooru.org/images/348/a7391685131ef45fd05b8d92c113abe34be8bafc.jpg",
-        "https://safebooru.org/images/348/6082b1902463eae217a6b7f890420047012ab184.png",
-        "https://safebooru.org/images/348/f7b26f056d614f918847bfe6b5c647e760d4c199.png"
+        "https://safebooru.org/images/861/bbe7212005c403003e4440bb12f6f148772c75b2.jpg",
+        "https://safebooru.org/images/605/2f41de9e9dcc31dc9427b52172c46262d5a7359c.png",
+        "https://safebooru.org/images/605/0c93dcfee9e9a33781e47b73dd68b36c919d3e74.gif"
       ]
     },
     {
@@ -393,9 +394,9 @@
         "daily_test_results/YahooImageClient/00000001.jpg",
         "daily_test_results/YahooImageClient/00000006.jpg",
         "daily_test_results/YahooImageClient/00000010.webp",
+        "daily_test_results/YahooImageClient/00000005.png",
         "daily_test_results/YahooImageClient/00000007.jpg",
-        "daily_test_results/YahooImageClient/00000002.jpg",
-        "daily_test_results/YahooImageClient/00000005.webp"
+        "daily_test_results/YahooImageClient/00000002.avif"
       ],
       "search_samples": [
         "https://wallpapers.com/images/featured/pikachu-4k-uzcr6pdp4a36rrd4.jpg",
@@ -405,29 +406,14 @@
     },
     {
       "name": "GelbooruImageClient",
-      "search_ok": true,
-      "download_ok": true,
-      "ok": true,
-      "n_results": 42,
-      "n_downloaded": 10,
+      "search_ok": false,
+      "download_ok": false,
+      "ok": false,
+      "n_results": 0,
+      "n_downloaded": 0,
       "error": null,
-      "downloaded_images": [
-        "daily_test_results/GelbooruImageClient/00000004.jpg",
-        "daily_test_results/GelbooruImageClient/00000001.jpg",
-        "daily_test_results/GelbooruImageClient/00000010.jpg",
-        "daily_test_results/GelbooruImageClient/00000006.jpg",
-        "daily_test_results/GelbooruImageClient/00000005.jpg",
-        "daily_test_results/GelbooruImageClient/00000008.jpg",
-        "daily_test_results/GelbooruImageClient/00000003.png",
-        "daily_test_results/GelbooruImageClient/00000002.png",
-        "daily_test_results/GelbooruImageClient/00000009.png",
-        "daily_test_results/GelbooruImageClient/00000007.png"
-      ],
-      "search_samples": [
-        "https://img4.gelbooru.com//images/c5/40/c540e388937d0e170453180d685887db.jpg",
-        "https://img4.gelbooru.com//images/0f/4e/0f4eae0d9d06e55b15b4206a6df71832.png",
-        "https://img4.gelbooru.com//images/81/2b/812be33e17eb5da9eda626bad40702e3.png"
-      ]
+      "downloaded_images": [],
+      "search_samples": []
     },
     {
       "name": "PexelsImageClient",
@@ -471,9 +457,9 @@
         "daily_test_results/PixabayImageClient/00000005.jpg"
       ],
       "search_samples": [
-        "https://pixabay.com/get/g0678c62c89ba12bfdb3c745f74c73e8519c6aedd96afe139b8a9e1036c77161587bd9ca551385daf461640650a2d835f0ced2ea66073c80df31254dfc40691b2_1280.jpg",
-        "https://pixabay.com/get/gea9a6143834437238f249dafb9b6bfba56a84ede92f2f110e1041a4d5f5b1fe383fde5ffe954dfb0336b2263b8b140ad6bd0fec87007fe7b13fc82a1e218cd99_1280.jpg",
-        "https://pixabay.com/get/g85e6bd2ba46809da24864f367ae66e8a5a34c067c4bc4710d3bdd23ce550eaf4f01e49ac31dc0adca4ede6bb85d4838349c5d09fb77cac329fe2acbdbb90fe2d_1280.jpg"
+        "https://pixabay.com/get/g7440ab4b9a0ed0321fde8e81362ebf4fb16a8329b338c51afb1802e95bc617ad8dc5851003a26410eb1a79ee81ad70059789513593d643b834136d2941eaf8b8_1280.jpg",
+        "https://pixabay.com/get/g446a2e2365b3fc609199c7c0fb0ad7caf16dab2d14c9112339b1e5545cc6c1bb68ce299bcde38bb8bcd851b0b7a807395a22dd716cf6fd0b506322f4cb87899d_1280.jpg",
+        "https://pixabay.com/get/gbb65588a6d2894314baf3a683390523846206a96f9bcbef0534785b8fb512d7bd585b9669fbb3b7569757341a801a25a05aeabf208954448ba6e04a216edf7cb_1280.jpg"
       ]
     },
     {
@@ -481,25 +467,25 @@
       "search_ok": true,
       "download_ok": true,
       "ok": true,
-      "n_results": 521,
+      "n_results": 417,
       "n_downloaded": 10,
       "error": null,
       "downloaded_images": [
+        "daily_test_results/DimTownImageClient/00000004.jpg",
         "daily_test_results/DimTownImageClient/00000001.jpg",
-        "daily_test_results/DimTownImageClient/00000004.webp",
+        "daily_test_results/DimTownImageClient/00000006.webp",
         "daily_test_results/DimTownImageClient/00000010.jpg",
-        "daily_test_results/DimTownImageClient/00000009.jpg",
-        "daily_test_results/DimTownImageClient/00000006.jpg",
-        "daily_test_results/DimTownImageClient/00000003.webp",
-        "daily_test_results/DimTownImageClient/00000007.jpg",
-        "daily_test_results/DimTownImageClient/00000002.webp",
-        "daily_test_results/DimTownImageClient/00000008.jpg",
-        "daily_test_results/DimTownImageClient/00000005.webp"
+        "daily_test_results/DimTownImageClient/00000003.jpg",
+        "daily_test_results/DimTownImageClient/00000007.webp",
+        "daily_test_results/DimTownImageClient/00000008.webp",
+        "daily_test_results/DimTownImageClient/00000002.jpg",
+        "daily_test_results/DimTownImageClient/00000005.jpg",
+        "daily_test_results/DimTownImageClient/00000009.webp"
       ],
       "search_samples": [
         "https://cc-img.townimg.com/uploads/2026/10/20261029154701904.jpg",
-        "https://cc-img.townimg.com/uploads/gallery-watermarks/47/47ca0c069040a2f998ebb6f2d77d823dd2a0b6920531ee1df6c0d348e7afb747.webp",
-        "https://cc-img.townimg.com/uploads/gallery-watermarks/70/70a146758cf42e631be17780244f62659c61e43b261b41da259486c581c2de22.webp"
+        "https://cc-img.townimg.com/uploads/gallery-previews/1a/1a7b9714b0916cc02b9af22af1567fa240093b7d2ef82502c045609d304c3c4e.jpg",
+        "https://cc-img.townimg.com/uploads/gallery-previews/ee/ee3fcc0e967069444ef9ae3f7bae605bfaced341612fe5aa1eaefee77c6a19a8.jpg"
       ]
     },
     {
@@ -741,14 +727,11 @@
       "download_ok": true,
       "ok": true,
       "n_results": 10,
-      "n_downloaded": 5,
+      "n_downloaded": 2,
       "error": null,
       "downloaded_images": [
-        "daily_test_results/LocGovImageClient/00000004.jpg",
         "daily_test_results/LocGovImageClient/00000001.jpg",
-        "daily_test_results/LocGovImageClient/00000003.jpg",
-        "daily_test_results/LocGovImageClient/00000002.jpg",
-        "daily_test_results/LocGovImageClient/00000005.jpg"
+        "daily_test_results/LocGovImageClient/00000002.jpg"
       ],
       "search_samples": [
         "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2021:2021rosen1082:0001/full/pct:100/0/default.jpg#h=3370&w=268",
@@ -987,9 +970,9 @@
         "daily_test_results/InternetArchiveImageClient/00000008.jpg"
       ],
       "search_samples": [
-        "https://archive.org/services/img/primi_s_airplane_panic__meet_fay_by_melodycharlotte_d8cstmd-fullview",
-        "https://archive.org/services/img/eternal-sailor-moon-stone-by-gbillustrations",
-        "https://archive.org/services/img/animated-pokemon-stickers"
+        "https://archive.org/services/img/macys-thanksgiving-day-parade-2012-pikachu-with-poke-ball-part-1",
+        "https://archive.org/services/img/mugen_pikachu_sprites_by_imhomiejaydev_de0rel2",
+        "https://archive.org/services/img/image_2026-02-24_133813320"
       ]
     },
     {
@@ -1075,13 +1058,13 @@
       "downloaded_images": [
         "daily_test_results/WallhavenImageClient/00000001.jpg",
         "daily_test_results/WallhavenImageClient/00000009.jpg",
+        "daily_test_results/WallhavenImageClient/00000006.jpg",
         "daily_test_results/WallhavenImageClient/00000003.jpg",
         "daily_test_results/WallhavenImageClient/00000005.png",
         "daily_test_results/WallhavenImageClient/00000004.png",
         "daily_test_results/WallhavenImageClient/00000002.jpg",
         "daily_test_results/WallhavenImageClient/00000008.png",
         "daily_test_results/WallhavenImageClient/00000010.png",
-        "daily_test_results/WallhavenImageClient/00000006.png",
         "daily_test_results/WallhavenImageClient/00000007.png"
       ],
       "search_samples": [
